@@ -14,7 +14,7 @@ function App() {
     setError(null);
     try {
       // Apuntamos al puerto 8000 que es donde está corriendo tu Python
-      const respuesta = await fetch('http://127.0.0.1:8000/api/usuario');
+      const respuesta = await fetch('https://proyecto-prueba-backend.onrender.com/api/usuario');
       
       if (!respuesta.ok) {
         throw new Error('No se pudo conectar con la API');
